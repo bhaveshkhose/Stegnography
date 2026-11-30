@@ -31,10 +31,10 @@ public class StegnographyOperation {
     private Integer imageHeight;
 
     @Column(name = "image_size_bytes")
-    private Long imageSizeBytes;
+    private double imageSizeBytes;
 
     @Column(name = "byte_storage_limit" )
-    private Long byteStorageLimit ;
+    private int byteStorageLimit ;
 
     @Column(name = "message_length")
     private Integer messageLength;
@@ -45,6 +45,11 @@ public class StegnographyOperation {
     @Column(name = "status", nullable = false, length = 20)
     private String status;
 
-    @Column(name = "created_at")
+    @Column(
+            name = "created_at",
+            insertable = false,
+            updatable = false
+    )
     private LocalDateTime createdAt;
+
 }

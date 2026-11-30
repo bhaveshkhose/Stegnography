@@ -18,9 +18,9 @@ public class StegnographyOperationRequest {
 
     private Integer imageHeight;
 
-    private Long imageSizeBytes;
+    private double imageSizeBytes;
 
-    private Long byteStorageLimit;
+    private int byteStorageLimit;
 
     private Integer messageLength;
 

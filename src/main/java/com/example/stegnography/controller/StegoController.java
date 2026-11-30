@@ -89,25 +89,4 @@ public class StegoController{
         }
     }
 
-
-    @PostMapping(
-        value = "/stegoOperation",
-        consumes = MediaType.MULTIPART_FORM_DATA_VALUE
-    )
-    public ResponseEntity<StegnographyOperationResponse> StegnographyOperation(
-            @RequestParam String msg ,
-            @RequestParam MultipartFile image
-    ){
-        BufferedImage bufferedImage = imageValidationService.validateImage(image);
-        Long byteStorageLimit = (long)imageValidationService.characterLimit(bufferedImage);
-        String imageName = image.getOriginalFilename();
-        int imageWidth = bufferedImage.getWidth();
-        int imageHeight = bufferedImage.getHeight();
-        int msgLength = msg.length();
-
-
-
-
-    }
-
 }
