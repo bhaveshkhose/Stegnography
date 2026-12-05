@@ -1,6 +1,6 @@
 package com.example.stegnography.service;
 
-import com.example.stegnography.dto.response.ImageInspectionResponse;
+import com.example.stegnography.response.ImageInspectionResponse;
 import org.junit.jupiter.api.Test;
 import org.springframework.mock.web.MockMultipartFile;
 

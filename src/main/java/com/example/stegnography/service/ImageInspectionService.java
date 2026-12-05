@@ -1,9 +1,9 @@
 package com.example.stegnography.service;
 
-import com.example.stegnography.dto.ValidatedImage;
-import com.example.stegnography.dto.response.CapacityResponse;
-import com.example.stegnography.dto.response.ImageInspectionResponse;
-import com.example.stegnography.dto.response.RgbInfoResponse;
+import com.example.stegnography.response.ValidatedImage;
+import com.example.stegnography.response.CapacityResponse;
+import com.example.stegnography.response.ImageInspectionResponse;
+import com.example.stegnography.response.RgbInfoResponse;
 import com.example.stegnography.enums.SteganographyAlgorithm;
 import com.example.stegnography.enums.SupportedImageFormat;
 import com.example.stegnography.utility.SteganographyConstants;

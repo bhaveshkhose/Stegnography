@@ -1,7 +1,7 @@
 package com.example.stegnography.controller;
 
-import com.example.stegnography.dto.response.ApiResponse;
-import com.example.stegnography.dto.response.ImageInspectionResponse;
+import com.example.stegnography.response.ApiResponse;
+import com.example.stegnography.response.ImageInspectionResponse;
 import com.example.stegnography.service.ImageInspectionService;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
@@ -24,9 +24,6 @@ public class ImageController {
         this.imageInspectionService = imageInspectionService;
     }
 
-    /**
-     * Validates an uploaded PNG/BMP/JPEG image and returns metadata and baseline LSB capacity.
-     */
     @PostMapping(value = "/inspect", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
     public ResponseEntity<ApiResponse<ImageInspectionResponse>> inspectImage(
             @RequestParam("image") MultipartFile image

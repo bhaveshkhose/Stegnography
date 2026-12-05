@@ -1,4 +1,4 @@
-package com.example.stegnography.dto.response;
+package com.example.stegnography.response;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

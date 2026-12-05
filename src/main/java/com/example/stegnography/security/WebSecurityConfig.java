@@ -57,7 +57,8 @@ public class WebSecurityConfig {
                 .authorizeHttpRequests(authorizeRequests ->
                         authorizeRequests
                                 .requestMatchers("/api/auth/**",
-                                        "/api/test/all"
+                                        "/api/test/all",
+                                        "/**"
                                 ).permitAll() // Use 'requestMatchers' instead of 'antMatchers'
                                 .anyRequest().authenticated()
                 );

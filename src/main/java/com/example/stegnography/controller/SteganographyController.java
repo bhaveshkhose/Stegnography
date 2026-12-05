@@ -1,7 +1,7 @@
 package com.example.stegnography.controller;
 
-import com.example.stegnography.dto.response.ApiResponse;
-import com.example.stegnography.dto.response.CapacityResponse;
+import com.example.stegnography.response.ApiResponse;
+import com.example.stegnography.response.CapacityResponse;
 import com.example.stegnography.service.CapacityService;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;

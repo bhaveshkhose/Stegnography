@@ -1,7 +1,7 @@
 
 package com.example.stegnography.service;
 
-import com.example.stegnography.dto.ValidatedImage;
+import com.example.stegnography.response.ValidatedImage;
 import com.example.stegnography.enums.SupportedImageFormat;
 import com.example.stegnography.exception.InvalidImageException;
 import com.example.stegnography.exception.UnsupportedImageFormatException;

@@ -1,6 +1,6 @@
 package com.example.stegnography.service;
 
-import com.example.stegnography.dto.response.CapacityResponse;
+import com.example.stegnography.response.CapacityResponse;
 import com.example.stegnography.enums.SteganographyAlgorithm;
 import com.example.stegnography.exception.InvalidSteganographyParameterException;
 import com.example.stegnography.utility.SteganographyConstants;
