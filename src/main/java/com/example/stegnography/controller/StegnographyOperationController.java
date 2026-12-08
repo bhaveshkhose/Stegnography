@@ -22,14 +22,6 @@ public class StegnographyOperationController {
 
 
 
-    @PostMapping(
-            value = "/insertMsg",
-            consumes = MediaType.MULTIPART_FORM_DATA_VALUE
-    )
-    public String insertMsg(){
 
-
-            return "";
-    }
 
 }

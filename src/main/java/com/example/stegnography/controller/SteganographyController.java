@@ -21,6 +21,7 @@ public class SteganographyController {
     private final CapacityService capacityService;
 
     public SteganographyController(CapacityService capacityService) {
+
         this.capacityService = capacityService;
     }
 
