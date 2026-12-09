@@ -81,7 +81,6 @@ public class StegoController{
 
             return ResponseEntity.status(HttpStatus.OK).body("Character can hide "+charCount);
 
-
         } catch (Exception e) {
             return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(
                     "Error :"+e.getMessage()
